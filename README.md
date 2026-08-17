@@ -1,1 +1,0 @@
-# EXATO_Natureza
